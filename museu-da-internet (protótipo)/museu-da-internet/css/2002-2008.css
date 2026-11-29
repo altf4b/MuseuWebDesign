@@ -1,0 +1,38 @@
+/* =========================================================
+   SALA 04 — 2002 A 2008
+   Visual: redes sociais da época, azul, caixas arredondadas,
+   sombras suaves, destaques e layout em colunas.
+   ========================================================= */
+* { box-sizing:border-box; }
+body { margin:0; background:#eef1f5; color:#26384a; font:15px Arial,Helvetica,sans-serif; }
+.topbar { height:66px; background:#245b91; display:flex; align-items:center; padding:0 max(5vw,20px); gap:35px; color:white; box-shadow:0 2px 5px #9ca9b6; }
+.logo { color:white; font-size:27px; font-weight:bold; text-decoration:none; letter-spacing:-2px; }
+.logo span { color:#a9d5ff; }
+nav { display:flex; gap:22px; flex:1; }
+nav a,.login { color:#eaf4ff; text-decoration:none; font-size:13px; }
+.login { border:1px solid #9dbbd6; padding:8px 14px; border-radius:4px; }
+main { max-width:1050px; margin:auto; padding:35px 25px; }
+.headline { display:flex; justify-content:space-between; align-items:center; background:linear-gradient(120deg,#fff,#dbeafa); border:1px solid #c7d8e8; border-radius:8px; padding:40px 7%; margin-bottom:40px; }
+.kicker,.year { color:#5083b2; font-size:11px; font-weight:bold; letter-spacing:1.5px; }
+h1 { font-size:clamp(3rem,7vw,5.5rem); line-height:.9; letter-spacing:-5px; color:#205b91; margin:15px 0; }
+.headline p { max-width:520px; line-height:1.65; color:#526579; }
+.bubble { width:145px; height:145px; border-radius:50%; display:grid; place-items:center; text-align:center; background:#f4c85e; color:#4b3b13; font-weight:bold; transform:rotate(8deg); box-shadow:5px 7px 0 #d9ad49; }
+h2 { color:#275f94; font-size:25px; }
+.grid { display:flex; gap:16px; }
+article { flex:1; border-radius:7px; padding:20px; background:white; border:1px solid #d5dfe8; box-shadow:0 2px 5px #dfe5eb; }
+article h3 { font-size:24px; margin:15px 0 8px; }
+article p { line-height:1.6; color:#5a6876; min-height:96px; }
+article a,.video-section a,.wiki a { color:#236ca9; font-weight:bold; font-size:13px; }
+.orkut { border-top:5px solid #ed9cae; }
+.myspace { border-top:5px solid #4389c5; }
+.facebook { border-top:5px solid #315b91; }
+.video-section { display:flex; gap:35px; align-items:center; margin:45px 0; padding:25px; background:#fff; border:1px solid #d5dfe8; border-radius:7px; }
+.video-frame { flex:1; min-height:210px; background:linear-gradient(135deg,#343434,#090909); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:#aaa; font-size:10px; letter-spacing:2px; }
+.play { color:white; border:2px solid white; width:54px; height:54px; border-radius:50%; display:grid; place-items:center; padding-left:4px; font-size:20px; }
+.video-section>div:last-child { flex:1; }
+.video-section p,.wiki p { color:#5a6876; line-height:1.7; }
+.wiki { padding:24px; background:#e2edf7; border-radius:7px; border:1px solid #c8d9e8; }
+.back { margin:35px 0 10px; }
+.back a { color:#356d9c; }
+footer { background:#1c456c; color:#c6d9e9; text-align:center; padding:22px; font-size:12px; }
+@media(max-width:700px) { .topbar { gap:15px; padding:0 15px; } nav { gap:10px; } nav a { font-size:11px; } .headline { padding:25px; } .bubble { display:none; } .grid,.video-section { flex-direction:column; } article p { min-height:0; } }

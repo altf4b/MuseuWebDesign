@@ -1,0 +1,34 @@
+/* =========================================================
+   SALA 02 — 1995 A 1997
+   Visual: portal dos anos 90, cores fortes, tabelas simuladas,
+   links sublinhados, centralização e estética "home page".
+   ========================================================= */
+body { margin:0; background:#d5d5d5; color:#111; font:16px Arial,Helvetica,sans-serif; }
+.top { background:#071c76; color:white; text-align:center; padding:18px 10px; border-bottom:7px ridge #f5c842; }
+.logo { font:bold 42px Georgia,serif; letter-spacing:-3px; text-shadow:3px 3px #e22; }
+.logo span { color:#ffe34d; }
+.top p { margin:4px; font-size:13px; }
+nav { background:#eee; padding:10px; text-align:center; border-bottom:2px solid #777; font-size:13px; }
+a { color:#00e; }
+main { max-width:960px; margin:15px auto; padding:15px; background:#fff; border:4px ridge #aaa; }
+marquee { display:block; background:#ff0; color:#d00; font-weight:bold; padding:6px; margin-bottom:15px; }
+h1 { color:#071c76; text-align:center; font: bold 30px Georgia,serif; }
+h2 { color:#a00000; border-bottom:3px double #aaa; font: bold 22px Georgia,serif; }
+.columns { display:flex; gap:18px; align-items:flex-start; }
+aside { width:220px; flex-shrink:0; background:#e5e9ff; border:2px outset #aaa; padding:10px; }
+aside h3 { background:#071c76; color:#fff; padding:6px; margin:0; font-size:15px; }
+aside ul { padding-left:20px; line-height:2; }
+.badge { border:3px double red; color:red; text-align:center; font-weight:bold; padding:8px; }
+.small { font-size:11px; }
+#sites { flex:1; }
+article { border:1px solid #aaa; background:#fafafa; padding:8px 12px; margin:10px 0; }
+article h3 { color:#071c76; margin:2px 0 6px; }
+article p { margin:5px 0; line-height:1.4; }
+.sample { border:3px ridge #aaa; margin:25px 0; padding:10px; background:#ffffcc; }
+.sample h2 { text-align:center; }
+.sample h3 { color:#d00; }
+.fake-buttons { display:inline-block; background:#ddd; border:3px outset #fff; padding:8px; font-size:12px; }
+#glossario { background:#eee; padding:12px; border:1px dashed #555; }
+.back { margin-top:25px; }
+footer { text-align:center; background:#071c76; color:#fff; padding:15px; font-size:12px; }
+@media(max-width:650px) { .columns { flex-direction:column; } aside { width:auto; } main { margin:8px; padding:10px; } }

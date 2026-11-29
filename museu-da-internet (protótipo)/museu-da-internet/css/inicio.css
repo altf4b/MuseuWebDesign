@@ -1,0 +1,42 @@
+/* =========================================================
+   MUSEU DA INTERNET — ESTILO DA PÁGINA INICIAL
+   Linguagem visual contemporânea: editorial + arquivo digital
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root { --ink:#171717; --paper:#f1efe9; --orange:#ff5b35; --line:#c9c5bb; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:'Space Grotesk',Arial,sans-serif; }
+.hero { min-height:78vh; padding:8vh 9vw; position:relative; overflow:hidden; color:#f7f4ed; background:#171717; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; }
+.hero:after { content:""; position:absolute; width:42vw; height:42vw; border:1px solid #555; border-radius:50%; right:-8vw; top:8vh; box-shadow:0 0 0 4vw #222,0 0 0 8vw #1d1d1d,0 0 0 12vw #222; opacity:.7; }
+.eyebrow,.section-tag,.era-number,.visit,footer { font:500 11px 'DM Mono',monospace; letter-spacing:.13em; }
+.eyebrow { color:#ff8b70; }
+h1 { max-width:800px; margin:20px 0; font-size:clamp(4rem,10vw,9rem); line-height:.86; letter-spacing:-.09em; position:relative; z-index:1; }
+.intro { max-width:510px; color:#c9c6bf; font-size:clamp(1rem,2vw,1.35rem); line-height:1.55; position:relative; z-index:1; }
+.enter { margin-top:28px; padding:15px 20px; background:var(--orange); color:#171717; text-decoration:none; font:500 12px 'DM Mono',monospace; position:relative; z-index:1; }
+.hero-stamp { position:absolute; right:10vw; bottom:10vh; z-index:2; border:1px solid #777; border-radius:50%; width:110px; height:110px; display:flex; align-items:center; justify-content:center; text-align:center; font:12px 'DM Mono',monospace; transform:rotate(12deg); }
+main { max-width:1180px; margin:auto; padding:90px 28px; }
+.welcome { display:grid; grid-template-columns:1fr 1fr; gap:8vw; padding-bottom:90px; border-bottom:1px solid var(--line); align-items:end; }
+.section-tag { color:#e24b2a; }
+h2 { font-size:clamp(2.3rem,5vw,4.4rem); line-height:.98; letter-spacing:-.07em; margin:16px 0 0; }
+.welcome p { max-width:520px; color:#5b5954; line-height:1.8; margin:0; }
+.section-heading { margin:75px 0 28px; }
+.section-heading h2 { font-size:clamp(2rem,4vw,3rem); }
+.eras { display:flex; flex-direction:column; gap:12px; }
+.era-card { min-height:185px; padding:26px 30px; color:inherit; text-decoration:none; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; border:1px solid var(--line); position:relative; transition:transform .2s,border-color .2s; }
+.era-card:hover { transform:translateX(8px); border-color:var(--ink); }
+.era-card strong { font-size:clamp(1.6rem,3vw,2.5rem); letter-spacing:-.05em; margin:10px 0 4px; }
+.era-number { opacity:.7; }
+.era-desc { color:#595751; }
+.visit { position:absolute; right:30px; bottom:30px; }
+.era-90 { background:#e5e9df; }
+.era-95 { background:#f4d8a6; }
+.era-98 { background:#d9e6f4; }
+.era-02 { background:#e5d9f3; }
+.era-now { background:#d9e8df; }
+.note { display:flex; gap:18px; margin-top:65px; padding:22px; border:1px solid var(--line); color:#5d5a54; line-height:1.6; }
+.note p { margin:0; }
+.note-icon { flex:0 0 28px; height:28px; display:grid; place-items:center; border-radius:50%; background:var(--ink); color:white; font-family:serif; }
+footer { display:flex; justify-content:space-between; gap:20px; padding:25px 9vw; background:#171717; color:#aaa; }
+@media(max-width:700px) { .hero { min-height:70vh; padding:70px 7vw; } .hero:after,.hero-stamp { display:none; } main { padding:55px 20px; } .welcome { grid-template-columns:1fr; gap:25px; padding-bottom:55px; } .visit { position:static; margin-top:18px; } .era-card { min-height:160px; } footer { flex-direction:column; padding:25px 7vw; } }

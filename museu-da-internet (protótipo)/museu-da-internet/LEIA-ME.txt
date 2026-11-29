@@ -1,0 +1,35 @@
+MUSEU DA INTERNET
+=================
+
+COMO ABRIR
+1. Extraia a pasta do projeto.
+2. Abra o arquivo index.html no navegador.
+3. Clique em uma das cinco salas para visitar cada época.
+
+ESTRUTURA
+- index.html
+- eras/
+  - 1990-1994.html
+  - 1995-1997.html
+  - 1998-2002.html
+  - 2002-2008.html
+  - 2009-atualmente.html
+- css/
+  - inicio.css
+  - 1990-1994.css
+  - 1995-1997.css
+  - 1998-2002.css
+  - 2002-2008.css
+  - 2009-atualmente.css
+
+TECNOLOGIAS
+Somente HTML e CSS. Não há JavaScript.
+Os formulários e links são HTML tradicional. A pesquisa na sala 1998–2002
+envia a consulta diretamente ao Google usando GET.
+
+OBSERVAÇÕES HISTÓRICAS
+As salas são interpretações visuais inspiradas nas tendências de cada época.
+Os links do Internet Archive apontam para capturas históricas quando disponíveis.
+Os serviços e páginas externos podem mudar ou ficar indisponíveis.
+A divisão 1998–2002 / 2002–2008 mantém os períodos solicitados; 2002 é
+um ano de transição entre as duas salas.

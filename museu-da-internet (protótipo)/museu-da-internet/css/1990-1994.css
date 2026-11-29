@@ -1,0 +1,25 @@
+/* =========================================================
+   SALA 01 — 1990 A 1994
+   Visual: documento acadêmico, HTML inicial, quase sem CSS.
+   ========================================================= */
+body { background:#fff; color:#000; font-family:"Times New Roman",Times,serif; font-size:16px; margin:8px; }
+header { border-bottom:2px solid #000; padding:8px 0 18px; }
+header a { color:#00e; }
+h1 { font-size:32px; margin:18px 0 5px; }
+.subtitle { font-style:italic; margin:0; }
+main { max-width:850px; margin:22px auto; }
+.intro { font-size:18px; }
+h2 { font-size:24px; }
+.entries { display:flex; flex-direction:column; }
+article { border-top:1px solid #999; padding:12px 0; }
+h3 { margin:5px 0; font-size:19px; }
+p { line-height:1.45; }
+a { color:#00e; }
+a:visited { color:#551a8b; }
+.browser { border:2px groove #aaa; max-width:700px; margin:35px auto; }
+.bar { background:#d6d6d6; border-bottom:2px groove #aaa; padding:5px; font:bold 13px Arial,sans-serif; }
+.screen { padding:18px; }
+.screen h2 { margin-top:0; }
+.tiny { font-size:12px; color:#555; }
+.back { margin:30px 0; }
+footer { border-top:1px solid #000; padding:12px 0; font:12px Arial,sans-serif; }
