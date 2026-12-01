@@ -1,0 +1,3 @@
+se inspirar nesse site tbm: https://evolution-of-the-web.ybouane.com/
+
+barra para mudança de gerações (não mudar estilo da barra, de preferencia ela deve ser discreta)
