@@ -1,3 +1,5 @@
 se inspirar nesse site tbm: https://evolution-of-the-web.ybouane.com/
 
 barra para mudança de gerações (não mudar estilo da barra, de preferencia ela deve ser discreta)
+
+alterar a primeira pagina do site, tirar o estilo genérico, adicionar um header, substituir os cards por um tela com uma timeline que o usuário arrasta para encontrar a era que ele quer
